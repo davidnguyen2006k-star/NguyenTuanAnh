@@ -202,3 +202,91 @@
 </footer>
 </body>
 </html>
+h1{
+    color: rgb(255, 0, 0);
+    text-align: center;
+}
+
+p {
+color: black;
+text-align: center;
+}
+
+#featured-title{
+    color: red;
+}
+
+
+.highlight{
+color: red;
+padding: 10px;
+border: 1px solid blue;
+}
+
+.product{
+display: inline-block ;
+padding: 8px 15px;
+border: 2px solid black;
+background-color: white;
+color: black;
+cursor: pointer;
+}
+
+.price-list{
+
+    margin-top: 25px;
+}
+
+.price-list h2 {
+    font-size: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    font-weight: bold;
+    background-color: white;
+}
+
+.footerr {
+    width: 100%;
+    border-top: 2px solid black;
+    margin-top: 25px;
+    padding: 20px;
+    text-align: center;
+}
+
+.header {
+    position: relative;
+    height: 80px;
+    border-bottom: 1px solid gray;
+}
+
+.header h1 {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    margin: 0;
+    font-size: 25px;
+}
+
+.menu {
+    position: absolute;
+    right: 10px;
+    top: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: blue;
+    margin-left: 15px;
+}
